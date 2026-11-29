@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bill Book</string>
+    <string name="shop_profile">Shop Profile</string>
+    <string name="bill_history">History</string>
+    <string name="add_item">Add Item</string>
+    <string name="generate_bill">Generate Bill</string>
+    <string name="clear_bill">Clear Bill</string>
+    <string name="share_whatsapp">Share on WhatsApp</string>
+    <string name="save_bill">Save &amp; Complete</string>
+</resources>
